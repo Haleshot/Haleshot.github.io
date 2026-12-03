@@ -14,4 +14,4 @@ I wrote the longer version of this in [Somebody has to read it](/posts/somebody-
 
 ---
 
-> This page is inspired by [Damo Mitchel's AI Manifesto](https://www.bydamo.la/p/ai-manifesto) and [Jake Worth's AI page](https://www.jakeworth.com/ai/).
+> This page is inspired by [Damola Morenikeji's AI Manifesto](https://www.bydamo.la/p/ai-manifesto) and [Jake Worth's AI page](https://www.jakeworth.com/ai/).
