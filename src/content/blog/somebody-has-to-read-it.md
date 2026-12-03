@@ -14,7 +14,7 @@ This one's about something that's been bugging me for a few weeks.
 
 In March I ran a workshop called "Technical Writing in the Age of AI" at the [Wikimedia DSDP event in Delhi](/posts/wikimedia-dsdp-experience/) (the [slides are here](https://haleshot.github.io/talks/technical-writing-wikimedia-03-2026/)). One section was on what writing as a practice involves, and two posts I like came up a fair bit there: Shreya Shankar's [Writing in the age of LLMs](https://www.sh-reya.com/blog/ai-writing/) and Prashanth Rao's [framework for technical writing](https://thedataquarry.com/blog/a-framework-for-reading-and-writing/). Both of them use a model when they write, and both are careful about how.
 
-So I'm in the "use the tools" camp; I even have [a page about it](/ai/), and this post was put together the same way. Then I read Colin Breck's [I don't want to read what you didn't write](https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/), which is a long way from that camp, and caught myself nodding at paragraph after paragraph.
+So I'm in the "use the tools" camp; I even have [a page about it](/ai/), and I wrote this post the same way. Then I read Colin Breck's [I don't want to read what you didn't write](https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write/), which is a long way from that camp, and caught myself nodding at paragraph after paragraph.
 
 ## The reading hasn't gotten any faster
 
