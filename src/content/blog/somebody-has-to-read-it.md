@@ -1,6 +1,6 @@
 ---
 title: "Somebody has to read it"
-description: "I draft with a model, and a post about unreadable AI writing still got to me. Notes on what I owe whoever reads the result."
+description: "Some thoughts on writing with AI, from someone who uses it..."
 pubDatetime: 2026-11-21T00:00:00Z
 author: "Srihari Thyagarajan"
 tags: ["writing", "ai", "technical-writing", "opinion"]
