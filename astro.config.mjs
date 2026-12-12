@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
+import { unified } from "@astrojs/markdown-remark";
 import sitemap from "@astrojs/sitemap";
 import react from "@astrojs/react";
 import tailwindcss from "@tailwindcss/vite";
@@ -8,7 +9,7 @@ import remarkToc from "remark-toc";
 import remarkCollapse from "remark-collapse";
 import { remarkLazyLoadImages } from "./src/utils/remarkLazyLoadImages.mjs";
 import { SITE } from "./src/config";
-import AstroPWA from "@vite-pwa/astro";
+import { AstroPWAIntegration as AstroPWA } from "@vite-pwa/astro";
 
 /**
  * Astro's sitemap typings currently narrow `changefreq` more aggressively than
@@ -22,13 +23,16 @@ const asChangefreq = (value) => /** @type {any} */ (value);
 export default defineConfig({
   site: SITE.website,
   trailingSlash: "ignore",
+  compressHTML: true,
   markdown: {
-    remarkPlugins: [
-      remarkToc,
-      // @ts-ignore - TypeScript has issues with remark plugin tuple syntax
-      [remarkCollapse, { test: "Table of contents" }],
-      remarkLazyLoadImages
-    ],
+    processor: unified({
+      remarkPlugins: [
+        remarkToc,
+        // @ts-ignore - TypeScript has issues with remark plugin tuple syntax
+        [remarkCollapse, { test: "Table of contents" }],
+        remarkLazyLoadImages
+      ],
+    }),
     shikiConfig: {
       // For more themes, visit https://shiki.style/themes
       themes: { light: "min-light", dark: "night-owl" },
@@ -120,7 +124,7 @@ export default defineConfig({
         start_url: "/",
         icons: [
           {
-            src: "haleshotfavicon.ico",
+            src: "haleshot-favicon.ico",
             sizes: "48x48",
             type: "image/x-icon",
           },
@@ -187,6 +191,9 @@ export default defineConfig({
       },
     },
     plugins: [tailwindcss()],
+    build: {
+      cssTarget: ["chrome111", "edge111", "firefox114", "safari16.4", "ios16.4"],
+    },
     optimizeDeps: {
       exclude: ["@resvg/resvg-js"],
     },
