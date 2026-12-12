@@ -20,7 +20,7 @@ permissions:
   id-token: write
 
 env:
-  NODE_VERSION: "20"
+  NODE_VERSION: "24"
   ASTRO_TELEMETRY_DISABLED: "1"
 
 jobs:
