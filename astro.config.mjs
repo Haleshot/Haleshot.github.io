@@ -142,7 +142,7 @@ export default defineConfig({
           },
         ],
       },
-      workbox: {
+      generateSW: {
         navigateFallback: "/404",
         globPatterns: ["**/*.{css,js,html,svg,woff,woff2,ttf,eot,ico}"],
       globIgnores: ["images/**"],
