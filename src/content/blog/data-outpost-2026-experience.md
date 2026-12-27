@@ -157,3 +157,9 @@ I spent a lot of the day with people, talking about what they were building (as 
   </div>
   <p class="data-outpost-gallery-hint">← scroll to see more →</p>
 </div>
+
+## Different from what I'm used to
+
+It was definitely different from the smaller meetups I go to back home, and from the conferences too. It gave me a small glimpse of what an event in SF can look like (it's just the one, so I won't read too much into it). With one company putting the whole thing together, it could easily have felt like two days of marketing, and it didn't.
+
+It was a good event on the whole, and I'm so glad I got to attend one in the Valley :D
