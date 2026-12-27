@@ -101,3 +101,9 @@ The afternoon was for "LLM Inference for the World of Agents" by [Zain Hasan](ht
   </div>
   <p class="data-outpost-gallery-hint">← scroll to see more →</p>
 </div>
+
+## The venue and the people
+
+The venue ([Convene, at 100 Stockton](https://www.google.com/maps/search/?api=1&query=Convene+100+Stockton+San+Francisco)) was lovely too, with enough room to stand around and talk between workshops, which I did plenty of. I met some really nice people that way, and they're a big part of why I enjoyed the day (and the conference more broadly).
+
+After a whole day indoors, I went for a stroll outside in the evening, and ended up doing the same the next day. It was a really nice way to see a bit of the city around the event, and taking the BART to and fro made it all _very_ convenient.
