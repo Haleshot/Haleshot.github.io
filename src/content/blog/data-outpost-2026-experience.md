@@ -72,7 +72,7 @@ The first day had [quite a bit to choose from](https://motherduck.com/blog/data-
 
 I started with [The Next Data Stack Has No UI](https://www.dataoutpost.ai/#the-next-data-stack-has-no-ui-building-end-to-end-analytics-with-agents-and-ducks) by [Mehdi Ouazza](https://motherduck.com/authors/mehdi-ouazza/), one of the MotherDuck folks themselves (and a popular devrel at that!). It was a nice general walkthrough of working with data through a coding agent. We'd been sent the prerequisites and setup steps beforehand (with some time to sort things out on the day too), and I wouldn't have minded a _little_ more time with it.
 
-Braintrust had the next one, "The Agent Loop: From Traces to Patterns to Better Agents", with Izzy Hurley and Spencer Seale. If you've been around anyone building agents of late, you've probably heard evals come up a _lot_ (and for good reason), so it was nice to go over them with people who work on this every day.
+Next up was "The Agent Loop: From Traces to Patterns to Better Agents" with Izzy Hurley and Spencer Seale from [Braintrust](https://www.braintrust.dev/). They walked us through evals (evals, _evals_!), which have been coming up a _lot_ of late, and it was nice to hear about them from people who work on this every day.
 
 The afternoon was for "LLM Inference for the World of Agents" by [Zain Hasan](https://ca.linkedin.com/in/zainhas) from [Together AI](https://www.together.ai/), and I _loved_ this one!! Zain knows this domain inside out, and the whole session was really well put together.
 
