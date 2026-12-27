@@ -107,3 +107,53 @@ The afternoon was for "LLM Inference for the World of Agents" by [Zain Hasan](ht
 The venue ([Convene, at 100 Stockton](https://www.google.com/maps/search/?api=1&query=Convene+100+Stockton+San+Francisco)) was lovely too, with enough room to stand around and talk between workshops, which I did plenty of. I met some really nice people that way, and they're a big part of why I enjoyed the day (and the conference more broadly).
 
 After a whole day indoors, I went for a stroll outside in the evening, and ended up doing the same the next day. It was a really nice way to see a bit of the city around the event, and taking the BART to and fro made it all _very_ convenient.
+
+## Conference day
+
+[Jordan Tigani](https://motherduck.com/authors/jordan-tigani/), MotherDuck's CEO, got the second day going with a nice intro called "Episode IV: A New Hope for Data". It came with its own Star Wars crawl _and_ a duck-print blazer, both of which you'll spot in the photos below.
+
+I sat in on a few sessions after that (they're all [listed here](https://www.dataoutpost.ai/talks)). The AheadComputing one was _really_ good! They [design RISC-V CPUs](https://riscv.org/blog/former-intel-engineers-form-aheadcomputing-to-break-cpu-performance-limits-with-risc-v-design/) (yes, a chip company at a data event), and Ben Holtzman, who heads data there, gave a talk called ["Thinking Ahead: Everyone Deserves Better Data"](https://www.dataoutpost.ai/#thinking-ahead-everyone-deserves-better-data).
+
+I spent a lot of the day with people, talking about what they were building (as I do at most of these). It was great meeting people in a setting like this.
+
+<div class="data-outpost-gallery">
+  <div class="data-outpost-gallery-scroll">
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/main-stage.jpeg" alt="A full room facing the main stage at Data Outpost" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">Settling in before the keynote</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/keynote-crawl.jpeg" alt="A Star Wars style text crawl on the main stage screens" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">A Star Wars powered intro, ha!</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/jordan-tigani-keynote.jpeg" alt="Jordan Tigani on stage in a duck-print blazer" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">Jordan Tigani and <em>the</em> blazer</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/erp-talk.jpeg" alt="Arnav Mishra on stage with a types of headaches meme on the screen" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">Arnav Mishra (Doss) on ERPs</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/semantic-layer-talk.jpeg" alt="Sam Redfern at the podium with a list of takeaways on the screen" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">Sam Redfern (Canva) with some takeaways on data agents</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/ai-at-scale-panel.jpeg" alt="Four panelists in conversation on the main stage" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">The panel on AI at scale</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/benn-stancil-talk.jpeg" alt="Benn Stancil on stage, seen from the back of a dark room" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">Benn Stancil welcoming us to Guess Town</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item">
+      <img src="/images/data-outpost-2026/conference-day-evening.jpeg" alt="Attendees talking in small groups next to a sign that reads Spend your tokens" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">People catching up towards the evening</figcaption>
+    </figure>
+    <figure class="data-outpost-gallery-item data-outpost-portrait">
+      <img src="/images/data-outpost-2026/view-from-venue.jpeg" alt="A San Francisco street at sunset, seen from a window at the venue" loading="lazy" style="margin: 0 !important" />
+      <figcaption style="margin: 0 !important">The view from the venue as day two was coming to a close</figcaption>
+    </figure>
+  </div>
+  <p class="data-outpost-gallery-hint">← scroll to see more →</p>
+</div>
