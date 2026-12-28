@@ -1,5 +1,5 @@
 ---
-title: "My experience at Data Outpost 2026, a long way from home"
+title: "Reflections on Data Outpost 2026"
 description: "Two days of workshops and talks on data, agents and evals in San Francisco, and how it compared to the events I usually go to in India."
 pubDatetime: 2026-12-27T00:00:00Z
 author: "Srihari Thyagarajan"
