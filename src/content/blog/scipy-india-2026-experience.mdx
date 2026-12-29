@@ -9,6 +9,20 @@ draft: false
 ---
 
 import Callout from "@/components/Callout.astro";
+import PhotoCarousel from "@/components/PhotoCarousel.astro";
+import dayStart from "@/assets/images/scipy-india-2026/workshop-day-start.jpeg";
+import registrationDesk from "@/assets/images/scipy-india-2026/registration-desk.jpeg";
+import someVolunteers from "@/assets/images/scipy-india-2026/some-volunteers.jpeg";
+import loraWorkshop from "@/assets/images/scipy-india-2026/lora-workshop.jpeg";
+import invitedWorkshop from "@/assets/images/scipy-india-2026/invited-workshop.jpeg";
+import pgmpyWorkshop from "@/assets/images/scipy-india-2026/pgmpy-workshop.jpeg";
+import circuitpythonWorkshop from "@/assets/images/scipy-india-2026/circuitpython-workshop.jpeg";
+import asfCall from "@/assets/images/scipy-india-2026/asf-call.jpeg";
+import jupyterDarshan from "@/assets/images/scipy-india-2026/jupyter-workshop-darshan.jpeg";
+import jupyterWorkshop from "@/assets/images/scipy-india-2026/jupyter-workshop.jpeg";
+import invitedWrapUp from "@/assets/images/scipy-india-2026/invited-workshop-wrap-up.jpeg";
+import jupyterWrapUp from "@/assets/images/scipy-india-2026/jupyter-workshop-wrap-up.jpeg";
+import dayOneWrapUp from "@/assets/images/scipy-india-2026/day-1-wrap-up.jpeg";
 
 Over the weekend of 19 and 20 December, [SciPy India 2026](https://scipy.in/2026/) took place at IIT Madras in Chennai, which is where I live. I co-organised it with [Agriya Khetarpal](https://agriyakhetarp.al/) and a small bunch of great folks, and it was my first time putting together a conference. It was also the first edition since 2021, so it's been a _while_, and I'm so glad this panned out!!
 
@@ -43,3 +57,84 @@ And then there were the emails. So many emails!! (If you attended, you'll also h
 ## A Saturday of workshops
 
 The [workshops](https://scipy.in/2026/programme/) were on the 19th, five of them across three rooms at the Department of Physics, and the tickets were gone before the day came around (?!). I was taken aback by how much interest there was (from my experience, fewer folks sign up for these hours-long sessions, at least compared to talks).
+
+I liked that there was one on notebooks as well (with widgets, at that!), where Darshan Kumar Paudyal and Anuj Kumar Singh went from sliders to building your own custom widgets in Jupyter. I'm a [notebook person](/about/), so no surprises there. Back at marimo, I loved the work [Vincent Warmerdam](https://koaning.io/) used to do with [wigglystuff](https://github.com/koaning/wigglystuff) and the [widget notebooks in the gallery](https://marimo.io/gallery?tag=widget); there were so many fun use cases in there! Having a whole workshop on them at our own conference was such a treat.
+
+There was also one on [pgmpy](https://pgmpy.org/) by Ankur Ankan, who started the project (and still maintains it!). We'd had a lightning talk on pgmpy at that very first community call, so it was nice to see it come back as a full workshop.
+
+Our invited workshop was with the Alaska Satellite Facility!! They ran _Microwave Image Processing_, a two-part session on [working with satellite radar images](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/), with some of the team joining on call from a _very_ different timezone. I was so excited to have them with us, and to see a room full of people working with data from space on their own laptops.
+
+<PhotoCarousel
+  label="Photos from the workshop day"
+  photos={[
+    {
+      src: dayStart,
+      alt: "Entrance of the Central Lecture Theatre at IIT Madras in the morning sun, with a SciPy India 2026 standee",
+      caption: "Just past 8 in the morning, before most people got here",
+    },
+    {
+      src: registrationDesk,
+      alt: "Two volunteers sorting notebooks and tote bags at the registration desk",
+      caption: "Getting the registration desk sorted",
+    },
+    {
+      src: someVolunteers,
+      alt: "Four volunteers standing on either side of the SciPy India 2026 standee",
+      caption: "Some of our volunteers, and me on the right!!",
+    },
+    {
+      src: loraWorkshop,
+      alt: "Participants with laptops in a lecture hall, facing two instructors and a projected screen",
+      caption: "The LoRA workshop",
+    },
+    {
+      src: invitedWorkshop,
+      alt: "An instructor speaking to a full lecture hall of participants with laptops",
+      caption: "Part one of Microwave Image Processing",
+    },
+    {
+      src: pgmpyWorkshop,
+      alt: "Rows of participants at wooden desks during the pgmpy workshop",
+      caption: "A full room for pgmpy",
+    },
+    {
+      src: circuitpythonWorkshop,
+      alt: "An instructor beside a projected Raspberry Pi Pico W pin map, with participants watching",
+      caption: "CircuitPython and IoT with Gajendra Deshpande",
+    },
+    {
+      src: asfCall,
+      alt: "A video call on the projector with a slide on NISAR objectives, and a camera recording it",
+      caption: "The Microwave Image Processing folks on call (thank you, Julia, given the timezone!!)",
+    },
+    {
+      src: jupyterDarshan,
+      alt: "Darshan at the front of a lecture hall during the Jupyter widgets workshop",
+      caption: "Darshan, during the Jupyter widgets workshop",
+    },
+    {
+      src: jupyterWorkshop,
+      alt: "View from the back of the Jupyter workshop, with participants working on laptops",
+      caption: "The same workshop, from the back of the room",
+    },
+    {
+      src: invitedWrapUp,
+      alt: "Group photo of invited workshop participants, with two instructors on the screen behind them",
+      caption: "Wrapping up Microwave Image Processing, with the folks on call in the photo too",
+    },
+    {
+      src: jupyterWrapUp,
+      alt: "Group photo of the Jupyter workshop participants and instructors in front of a blackboard",
+      caption: "Wrapping up the Jupyter workshop",
+    },
+    {
+      src: dayOneWrapUp,
+      alt: "Group photo outside the Central Lecture Theatre around the SciPy India 2026 standee",
+      caption: "End of day one",
+    },
+  ]}
+/>
+
+## A Sunday of talks and posters
+
+On the 20th, we moved over to the IC&SR building for the [talks](https://scipy.in/2026/programme/), with two tracks running side by side. As an organiser, I had a lot of running around to do, so I was in and out of both halls and only got to sit in on some of them (I'll be catching up on the recordings soon).
