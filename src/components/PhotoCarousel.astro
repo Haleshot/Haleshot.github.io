@@ -1,0 +1,151 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  label: string;
+  photos: { src: ImageMetadata; alt: string; caption: string }[];
+}
+
+const { label, photos } = Astro.props;
+---
+
+<photo-carousel class="not-prose">
+  <div class="track" role="region" aria-label={label} tabindex="0">
+    {
+      photos.map(({ src, alt, caption }) => (
+        <figure style={`--ratio: ${src.width / src.height}`}>
+          <Image src={src} alt={alt} widths={[520, src.width]} sizes="(max-width: 640px) 85vw, 520px" loading="lazy" />
+          <figcaption>{caption}</figcaption>
+        </figure>
+      ))
+    }
+  </div>
+  <div class="controls">
+    <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+    <span aria-live="polite">1 / {photos.length}</span>
+    <button type="button" data-step="1" aria-label="Next photo">→</button>
+  </div>
+</photo-carousel>
+
+<style>
+  photo-carousel {
+    --photo-height: min(390px, 60vw);
+    display: block;
+    margin: 2rem 0;
+    color: var(--foreground);
+  }
+  .track {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+  .track::-webkit-scrollbar {
+    display: none;
+  }
+  figure {
+    flex: 0 0 calc(var(--photo-height) * var(--ratio));
+    margin: 0;
+    scroll-snap-align: start;
+  }
+  figure img {
+    width: 100%;
+    height: var(--photo-height);
+    margin: 0;
+    border: 0;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  figcaption {
+    padding: 0.5rem 0.25rem 0;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    text-align: center;
+    opacity: 0.8;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+  }
+  button {
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  button:hover:not(:disabled) {
+    color: var(--accent);
+  }
+  button:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+</style>
+
+<script>
+  class PhotoCarousel extends HTMLElement {
+    connectedCallback() {
+      const track = this.querySelector<HTMLElement>(".track");
+      const counter = this.querySelector("span");
+      const buttons = [...this.querySelectorAll<HTMLButtonElement>("button")];
+      const figures = [...this.querySelectorAll<HTMLElement>("figure")];
+      if (!track || !counter) return;
+
+      const left = (figure: HTMLElement) =>
+        figure.offsetLeft - figures[0].offsetLeft;
+      const atEnd = () =>
+        track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      const current = () => {
+        if (atEnd()) return figures.length - 1;
+        const distances = figures.map((f) =>
+          Math.abs(left(f) - track.scrollLeft)
+        );
+        return distances.indexOf(Math.min(...distances));
+      };
+      let target: number | null = null;
+      const update = () => {
+        const index = current();
+        counter.textContent = `${index + 1} / ${figures.length}`;
+        buttons[0].disabled = track.scrollLeft <= 2;
+        buttons[1].disabled = atEnd();
+      };
+
+      for (const button of buttons) {
+        button.addEventListener("click", () => {
+          const step = Number(button.dataset.step);
+          const from = target ?? track.scrollLeft;
+          const next =
+            step > 0
+              ? figures.find((f) => left(f) > from + 2)
+              : figures.findLast((f) => left(f) < from - 2);
+          if (next && !(step > 0 && atEnd())) {
+            const max = track.scrollWidth - track.clientWidth;
+            target = Math.min(left(next), max);
+            const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+            track.scrollTo({
+              left: target,
+              behavior: reduce.matches ? "auto" : "smooth",
+            });
+          }
+        });
+      }
+      track.addEventListener("scroll", update, { passive: true });
+      track.addEventListener("scrollend", () => {
+        target = null;
+      });
+      update();
+    }
+  }
+
+  if (!customElements.get("photo-carousel")) {
+    customElements.define("photo-carousel", PhotoCarousel);
+  }
+</script>

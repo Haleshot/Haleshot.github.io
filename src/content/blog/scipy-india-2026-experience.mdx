@@ -1,0 +1,253 @@
+---
+title: "Co-organising SciPy India 2026"
+description: "My journey with SciPy India so far, from community calls, meetups and booths to co-organising its first conference since 2021."
+pubDatetime: 2026-12-29T00:00:00Z
+author: "Srihari Thyagarajan"
+tags: ["scipy-india", "python", "open-source", "community", "conference", "workshop", "chennai"]
+featured: false
+draft: false
+---
+
+import { Image } from "astro:assets";
+import Callout from "@/components/Callout.astro";
+import PhotoCarousel from "@/components/PhotoCarousel.astro";
+import dayStart from "@/assets/images/scipy-india-2026/workshop-day-start.jpeg";
+import registrationDesk from "@/assets/images/scipy-india-2026/registration-desk.jpeg";
+import someVolunteers from "@/assets/images/scipy-india-2026/some-volunteers.jpeg";
+import loraWorkshop from "@/assets/images/scipy-india-2026/lora-workshop.jpeg";
+import invitedWorkshop from "@/assets/images/scipy-india-2026/invited-workshop.jpeg";
+import pgmpyWorkshop from "@/assets/images/scipy-india-2026/pgmpy-workshop.jpeg";
+import circuitpythonWorkshop from "@/assets/images/scipy-india-2026/circuitpython-workshop.jpeg";
+import asfCall from "@/assets/images/scipy-india-2026/asf-call.jpeg";
+import jupyterDarshan from "@/assets/images/scipy-india-2026/jupyter-workshop-darshan.jpeg";
+import jupyterWorkshop from "@/assets/images/scipy-india-2026/jupyter-workshop.jpeg";
+import invitedWrapUp from "@/assets/images/scipy-india-2026/invited-workshop-wrap-up.jpeg";
+import jupyterWrapUp from "@/assets/images/scipy-india-2026/jupyter-workshop-wrap-up.jpeg";
+import dayOneWrapUp from "@/assets/images/scipy-india-2026/day-1-wrap-up.jpeg";
+import dharhasOne from "@/assets/images/scipy-india-2026/dharhas-keynote-1.jpeg";
+import dharhasTwo from "@/assets/images/scipy-india-2026/dharhas-keynote-2.jpeg";
+import keynoteQuestion from "@/assets/images/scipy-india-2026/keynote-question.jpeg";
+import ganeshTalk from "@/assets/images/scipy-india-2026/ganesh-talk.jpeg";
+import secondHall from "@/assets/images/scipy-india-2026/second-hall.jpeg";
+import profRaghavan from "@/assets/images/scipy-india-2026/prof-venkatesh-raghavan.jpeg";
+import posterArea from "@/assets/images/scipy-india-2026/poster-area.jpeg";
+import posterOne from "@/assets/images/scipy-india-2026/poster-1.jpeg";
+import posterTwo from "@/assets/images/scipy-india-2026/poster-2.jpeg";
+import theTeam from "@/assets/images/scipy-india-2026/the-team.jpeg";
+import wrapUp from "@/assets/images/scipy-india-2026/wrap-up.jpeg";
+
+Over the weekend of 19 and 20 December, [SciPy India 2026](https://scipy.in/2026/) took place at IIT Madras in Chennai, which is where I live. I co-organised it with [Agriya Khetarpal](https://agriyakhetarp.al/) and a small bunch of great folks, and it was my first time putting together a conference. It was also the first edition since 2021, so it's been a _while_, and I'm so glad this panned out!!
+
+If you haven't come across it before, [SciPy India](https://scipy.in/) is a community for people in India who use (and build) open source tools for science. This post is my side of things, starting from well before the conference weekend.
+
+<Callout title="Looking for the official recap?">
+
+There's a [full recap](https://scipy.in/blog/2026-12-26-scipy-india-2026-recap) on the SciPy India site, with the schedule and everyone who spoke.
+
+</Callout>
+
+## How I got looped in
+
+SciPy India has been around since 2009, with most of the [earlier editions](https://scipy.in/past-editions) held at IIT Bombay. I got involved in July 2025, when the community was starting back up with its first online call. I gave a talk on [marimo](https://marimo.io/) (I was interning there at the time) and co-authored [the recap of the call](https://scipy.in/blog/2025-07-26-community-call-1) too ([looking at my blog now](/posts/?from=recaps), I guess I got accustomed to writing recaps soon after).
+
+Then came IndiaFOSS 2025 that September, where we [participated as a devroom](https://scipy.in/blog/2025-09-21-indiafoss-science-devroom) on FOSS in Science. The room was packed (with people standing at the back, too!!), and it got us thinking about [what else we could do](https://github.com/scipy-india/planning/issues/17) besides an online call every month.
+
+As we wrapped up the online calls towards the end of the year, we decided to be a lot more bullish on having an offline presence. That meant community booths, collaborations with other communities, and eventually a conference of our _own_.
+
+In February, I helped set up a [joint meetup with BangPypers](https://scipy.in/blog/2026-02-21-bangpypers-joint-meetup) in Bengaluru. That's also where I met [Ganesh Kathiresan](https://github.com/ganesh-k13), a NumPy maintainer who gave a talk there, and who returned as a speaker at our conference (always lovely hosting him!).
+
+After that came the community booths, at [PyConf Hyderabad](/posts/pyconf-hyd-experience/), [ChennaiFOSS](/posts/chennaifoss-2026-experience/) and [IndiaFOSS](/posts/indiafoss-2026-experience/) (some of our events are [written up on the SciPy India blog](https://scipy.in/blog/category/events) too). I'd meet people who had been to the original conference and wanted to know what was happening now, and others who were hearing about us for the first time and asking how they could help.
+
+ChennaiFOSS, in April, was my first time on the IIT Madras campus. I was there to staff our booth, but somewhere between the conversations (and the deer, blackbucks _and_ monkeys I'd seen on the way in), it struck me that this could be a really good place for our own conference. Eight months later, we were back in that very building with one :)
+
+## The planning (and the emails)
+
+We'd run [meetups and booths](https://scipy.in/events/#past-events) before, albeit nothing close to this size, so I learnt a fair bit of it on the go. Between Agriya, me and the rest of the [team](https://scipy.in/2026/team), we had a venue to sort out, speakers and sponsors to reach out to, external vendors to coordinate with (for food and other misc. things), and _far_ more proposals than two days could hold. Many an evening went into reading through those (saying no to good ones was the hardest bit).
+
+And then there were the emails. So many emails!! (If you attended, you'll also have had a few from me about the feedback form, among other things. Thank you for putting up with those.)
+
+## A Saturday of workshops
+
+The [workshops](https://scipy.in/2026/programme/) were on the 19th, five of them across three rooms at the Department of Physics, and the tickets were gone before the day came around (?!). I was taken aback by how much interest there was (from my experience, fewer folks sign up for these hours-long sessions, at least compared to talks).
+
+I liked that there was one on notebooks as well (with widgets, at that!), where Darshan Kumar Paudyal and Anuj Kumar Singh went from sliders to building your own custom widgets in Jupyter. I'm a [notebook person](/about/), so no surprises there. Back at marimo, I loved the work [Vincent Warmerdam](https://koaning.io/) used to do with [wigglystuff](https://github.com/koaning/wigglystuff) and the [widget notebooks in the gallery](https://marimo.io/gallery?tag=widget); there were so many fun use cases in there! Having a whole workshop on them at our own conference was such a treat.
+
+There was also one on [pgmpy](https://pgmpy.org/) by Ankur Ankan, who started the project (and still maintains it!). We'd had a lightning talk on pgmpy at that very first community call, so it was nice to see it come back as a full workshop.
+
+Our invited workshop was with the Alaska Satellite Facility!! They ran _Microwave Image Processing_, a two-part session on [working with satellite radar images](https://asf.alaska.edu/trainings/asf-sar-workshop-at-scipy-india-2026/), with some of the team joining on call from a _very_ different timezone. I was so excited to have them with us, and to see a room full of people working with data from space on their own laptops.
+
+<PhotoCarousel
+  label="Photos from the workshop day"
+  photos={[
+    {
+      src: dayStart,
+      alt: "Entrance of the Central Lecture Theatre at IIT Madras in the morning sun, with a SciPy India 2026 standee",
+      caption: "Just past 8 in the morning, before most people got here",
+    },
+    {
+      src: registrationDesk,
+      alt: "Two volunteers sorting notebooks and tote bags at the registration desk",
+      caption: "Getting the registration desk sorted",
+    },
+    {
+      src: someVolunteers,
+      alt: "Four volunteers standing on either side of the SciPy India 2026 standee",
+      caption: "Some of our volunteers, and me on the right!!",
+    },
+    {
+      src: loraWorkshop,
+      alt: "Participants with laptops in a lecture hall, facing two instructors and a projected screen",
+      caption: "The LoRA workshop",
+    },
+    {
+      src: invitedWorkshop,
+      alt: "An instructor speaking to a full lecture hall of participants with laptops",
+      caption: "Part one of Microwave Image Processing",
+    },
+    {
+      src: pgmpyWorkshop,
+      alt: "Rows of participants at wooden desks during the pgmpy workshop",
+      caption: "A full room for pgmpy",
+    },
+    {
+      src: circuitpythonWorkshop,
+      alt: "An instructor beside a projected Raspberry Pi Pico W pin map, with participants watching",
+      caption: "CircuitPython and IoT with Gajendra Deshpande",
+    },
+    {
+      src: asfCall,
+      alt: "A video call on the projector with a slide on NISAR objectives, and a camera recording it",
+      caption: "The Microwave Image Processing folks on call (thank you, Julia, given the timezone!!)",
+    },
+    {
+      src: jupyterDarshan,
+      alt: "Darshan at the front of a lecture hall during the Jupyter widgets workshop",
+      caption: "Darshan, during the Jupyter widgets workshop",
+    },
+    {
+      src: jupyterWorkshop,
+      alt: "View from the back of the Jupyter workshop, with participants working on laptops",
+      caption: "The same workshop, from the back of the room",
+    },
+    {
+      src: invitedWrapUp,
+      alt: "Group photo of invited workshop participants, with two instructors on the screen behind them",
+      caption: "Wrapping up Microwave Image Processing, with the folks on call in the photo too",
+    },
+    {
+      src: jupyterWrapUp,
+      alt: "Group photo of the Jupyter workshop participants and instructors in front of a blackboard",
+      caption: "Wrapping up the Jupyter workshop",
+    },
+    {
+      src: dayOneWrapUp,
+      alt: "Group photo outside the Central Lecture Theatre around the SciPy India 2026 standee",
+      caption: "End of day one",
+    },
+  ]}
+/>
+
+## A Sunday of talks and posters
+
+On the 20th, we moved over to the IC&SR building for the [talks](https://scipy.in/2026/programme/), with two tracks running side by side. As an organiser, I had a lot of running around to do, so I was in and out of both halls and only got to sit in on some of them (I'll be catching up on the recordings soon).
+
+Agriya and I opened the day with the welcome slides, and then Dharhas Pothina got us going with a keynote on 18 years of SciPy. He did his BTech right here at IIT Madras (so a homecoming of sorts!), and people were still finding him with questions later in the day.
+
+[Ganesh Kathiresan](https://github.com/ganesh-k13), from the February meetup, talked about getting `np.bitwise_count` into NumPy. That _one_ function took 27 months and 77 review comments (a good reminder of the patience this work asks for, with no quick gratification, unlike most things these days). Agriya had a talk to give as well, on SciPy's voyage to WebAssembly (it helped that his was towards the end of the day).
+
+I also got to meet [Dr. Prabhu Ramachandran](https://github.com/prabhuramachandran), who started SciPy India back in 2009. He was glad to see it going again (always good to have the OG's approval!), and that was really nice to hear, coming from him. I met a few folks from the [FOSSEE](https://fossee.in/) team at IIT Bombay as well.
+
+And in between all of this, there were the posters and plenty of tea.
+
+<PhotoCarousel
+  label="Photos from the conference day"
+  photos={[
+    {
+      src: dharhasOne,
+      alt: "Dharhas Pothina at the podium with the title slide of his keynote, 18 Years of SciPy",
+      caption: "Dharhas, kicking off his keynote",
+    },
+    {
+      src: dharhasTwo,
+      alt: "Dharhas Pothina at the podium beside a slide titled Three Problems We Have to Solve",
+      caption: "And a little further in",
+    },
+    {
+      src: keynoteQuestion,
+      alt: "An attendee standing with a microphone to ask a question in the main auditorium",
+      caption: "One of the questions after the keynote",
+    },
+    {
+      src: ganeshTalk,
+      alt: "Ganesh Kathiresan at the podium, with a slide listing projects that use his function",
+      caption: "Ganesh, on who uses np.bitwise_count in the wild",
+    },
+    {
+      src: secondHall,
+      alt: "View from the back of the A.M.M. Arunachalam Auditorium during a talk",
+      caption: "The other track, in the second hall",
+    },
+    {
+      src: profRaghavan,
+      alt: "Seven people standing on either side of the SciPy India 2026 standee, one of them holding a booklet",
+      caption: "Prof. Venkatesh Raghavan, who gave our afternoon keynote, with his fellow delegates and some of our team",
+    },
+    {
+      src: posterArea,
+      alt: "Lobby with poster boards on the right and a SciPy India 2026 standee on the left",
+      caption: "The poster area",
+    },
+    {
+      src: posterOne,
+      alt: "A presenter explaining a poster on an R package for climate and health modelling",
+      caption: "A poster on climate and health modelling",
+    },
+    {
+      src: posterTwo,
+      alt: "A presenter pointing at a poster while another attendee looks on",
+      caption: "More poster conversations",
+    },
+  ]}
+/>
+
+## A lovely team of volunteers
+
+We couldn't have pulled this off without our volunteers, and they were such a lovely team to work with!! A big thank you to [Vivek Yadav](https://github.com/vy199901), Shalini Sharma, [Snigdha S](https://github.com/snigdhaaX), [Murugan Santhosh](https://github.com/terminaljoint), [Kameshwaran B](https://github.com/Technomaniac143), Abhishek Sharma, [Abel Abraham](https://github.com/AbelAbraham77), [Swayam Singh](https://github.com/swayaminsync), Somsubhra and Yash.
+
+<figure>
+  <Image
+    src={theTeam}
+    alt="Ten members of the SciPy India team standing together on and in front of the stage"
+    widths={[768, 1024]}
+    sizes="(max-width: 768px) 100vw, 768px"
+  />
+  <figcaption class="text-center">The team, at the end of the conference</figcaption>
+</figure>
+
+They dived right in on both days, ad-hoc things included. Abel and Swayam did all of this with talks of their own to give, too. A lot of what they did probably went unnoticed on the day, so I wanted to say it here too.
+
+## Until the next one
+
+It's been a little over a week now, and I'm mostly just happy that SciPy India is back after that hiatus. I hope it goes on as an annual thing from here. That can't come down to one or two people though (true of any community, I think), so I'd love for more of you to join in and take it forward as much as we have.
+
+We're getting the recordings edited, and they'll go up on our [YouTube channel](https://www.youtube.com/@scipy-india) gradually. I also don't want there to be such a big gap before the next SciPy India _anything_, so I'm hoping we can do a few collaborations with city communities sometime soon.
+
+<Callout title="Want to join in?">
+
+If you run a city community, or you'd like to help out with the next one, come say hi on [Zulip](https://zulip.scipy.in) :)
+
+</Callout>
+
+A big thank you to the folks at FOSS United as well, since the IndiaFOSS devroom is where a lot of us first came together (I [wrote a little about that](https://forum.fossunited.org/t/scipy-india-2026-an-indiafoss-devroom-success-story/9930?u=srihari_thyagarajan) on their forum).
+
+<figure>
+  <Image
+    src={wrapUp}
+    alt="Large group photo of attendees, speakers and the team in the T.T. Jagannathan Auditorium, with SciPy India 2026 on the screens"
+    widths={[768, 1536, 2000]}
+    sizes="(max-width: 768px) 100vw, 768px"
+  />
+  <figcaption class="text-center">Those of us who were around for one last photo!!</figcaption>
+</figure>
+
+To the speakers, workshop instructors, poster presenters, volunteers and attendees alike, thank you for spending your weekend with us. I had a great time at my first one!!
