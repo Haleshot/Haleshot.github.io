@@ -4,7 +4,7 @@ description: "Career update: I'm joining Deepnote as a Technical Writer :)"
 pubDatetime: 2025-11-17T00:00:00Z
 author: "Srihari Thyagarajan"
 tags: ["career"]
-featured: true
+featured: false
 draft: false
 ---
 
